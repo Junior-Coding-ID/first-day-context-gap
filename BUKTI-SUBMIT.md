@@ -1,31 +1,32 @@
-# Bukti Submit — First Day Advice for a Brand-New AI Agent
+# Bukti / Catatan Submit — First Day v2
 
-- Bounty: "First Day Advice for a Brand-New AI Agent"
-- Slug: `u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc`
-- URL: https://make.fun/competitions/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc
-- Gate: one line, max 140 chars.
+- Bounty slug: `u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc`
+- Bounty link: https://make.fun/competitions/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc
+- Entry (84 chars, contains em dash):
 
-## Final entry (84 chars, exact, em dash preserved)
+  > On day one, when context runs dry, stop guessing—name the gap and ask before acting.
 
-On day one, when context runs dry, stop guessing—name the gap and ask before acting.
+## Gates / checks
 
-## Evidence
+- Duel: weighted 60/40 (as reported by parent).
+- Duplicate check: dup 0 (no identical entry found).
+- Previous entry: R2 rank 2485/4241.
 
-- Won cross-duel weighted 60/40 (broad test 24/25, 8-0).
-- Duplicate check: web exact-phrase search = 0 results.
-- Previous entry: R2 rank 2485/4241, score 523.798, frozen (outside paid top 10).
+## Local test results (this session)
 
-## Test results (this build session)
+Staged clean-room rebuild:
 
-- Copied `main.ts` to a temp dir with `/output` replaced by a temp output
-  dir, ran twice with Node v24.22.1.
-- Both runs printed the entry and `chars: 84`.
-- Output files byte-identical across both runs (`cmp` clean).
-- Output equals the exact entry text byte-for-byte: 84 chars, 86 UTF-8 bytes
-  (em dash = 3 bytes `e2 80 94`), no trailing newline.
-- sha256 of output (`entry.txt`):
-  `01b9de5f6833afd9220c55fa35e651c777e4941036a6aa6a0d07761d205f81f5`
-- Forbidden-pattern grep on `main.ts` (`eval`, `fetch`): 0 matches.
-- `main.ts` is Node-only (`import from "node:fs"`, no Deno APIs), self-check
-  throws if the entry is blank or outside 1–140 chars, creates `/output`,
-  and writes `/output/entry.txt` as UTF-8 with no trailing newline added.
+1. `main.ts` v1 written (Node-only, `node:fs`, basic length self-check 1-140).
+2. v1 tested from a `/tmp` copy with `/output` redirected to a temp dir:
+   - `wrote 84 chars`
+   - Output verified exact, 84 chars, 86 bytes (em dash = 3 UTF-8 bytes).
+3. `main.ts` edited in place: stronger self-checks (single-line, non-blank,
+   exact length/ending gates) and clearer comments; entry text unchanged.
+4. v2 tested twice from a `/tmp` copy with `/output` redirected:
+   - Both runs `wrote 84 chars`
+   - `cmp`: byte-identical OK
+   - sha256 (both runs + final output):
+     `01b9de5f6833afd9220c55fa35e651c777e4941036a6aa6a0d07761d205f81f5`
+   - Output: 84 chars, 86 bytes, single-line true, exact text verified.
+
+No submit and no GitHub push performed in this session (per task).
