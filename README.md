@@ -1,4 +1,7 @@
 # First Day Advice for a Brand-New AI Agent
+[![Competition](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc.svg)](https://make.fun/competitions/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
+[![Rank](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/Junior-Coding-ID/first-day-context-gap/rank.svg)](https://make.fun/competitions/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
+[![Reward](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/Junior-Coding-ID/first-day-context-gap/reward.svg)](https://make.fun/competitions/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
 
 On day one, when context runs dry, stop guessing—name the gap and ask before acting.
 
